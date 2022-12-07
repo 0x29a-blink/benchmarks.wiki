@@ -76,3 +76,59 @@ Shader Quality: Extreme
 Particle Effects Quality: Ultra
 Ray Tracing Quality: Extreme
 
+# Mordhau
+## Settings
+### Display
+Resolution: 3840x2160 16:9
+Resolution Scale: 1.00
+Window Mode: Fullscreen
+Frame Rate Limit: 250
+NVIDIA Reflex Low Latency: Enabled + Boost
+Vertical Sync: [ ]
+Field of View: 101
+Gamma: 1.00
+### Graphics
+Anti Aliasing: Temporal AA
+Texture Quality: Ultra
+Effects Quality: Ultra
+Effects Quality: Ultra
+Shadow Quality: Ultra
+Indirect Shadows: [ ]
+View Distance: Ultra
+Post Process Quality: Ultra
+Foliage Density: Ultra
+Character Quality: Ultra
+Character Quality: High
+Character Cloth: All Cloth
+Ragdoll Quality: High
+Screen Space Reflections: Ultra
+Bloom: 1.00
+Motion Blur: 0.00
+Ambient Occlusion [ x ]
+Lens Flares: [ x ]
+
+# Ready or Not (DirectX 12)
+## Settings
+### Simple Graphics Settings
+Screen Mode: Windowed Fullscreen
+Resolution: 3840x2160
+Resolution Scale: 100%
+Field of View: 100
+### Advanced Graphics Settings
+Texture Quality: Epic
+Shadow Quality: Epic
+Post Processing Quality: Epic
+Anti-Aliasing Quality: Epic
+VFX Quality: Epic
+View Distance: Epic
+Frame Limit: [ ]
+Motion Blur: Epic
+Flashlight Bounce Light: [ x ]
+World Decals Enabled: [ x ]
+World Decal Fade Distance: 100%
+Mirror Resolution Scale: 100%
+Mirror Anti-Aliasing: [ x ]
+Mirror Decals: [ x ]
+Mirror Dynamic Shadows: [ x ]
+DLSS Quality: Quality
+NVIDIA Reflex Low Latency: Enabled + Boost
