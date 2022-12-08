@@ -1,3 +1,6 @@
+# Data
+If you make your way over to [here](https://github.com/0x29a-blink/benchmarks/wiki/Games) you'll be able to find a list of the settings used in X game and have a direct link to the CSV data and Video Link. For Example: [Garry's Mod](https://github.com/0x29a-blink/benchmarks/wiki/Games#garrys-mod-x64)
+
 # [Specs](https://pcpartpicker.com/user/really_dontblink/saved/#view=ngZt3C)
 ```
 Intel Core i9-13900k
