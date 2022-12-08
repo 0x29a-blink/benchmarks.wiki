@@ -48,17 +48,17 @@ Logitech Z407 Speakers
     - Recording Format: mp4
     - Audio Track(s): 
         - 1: [x] 2: [x] 3: [x] 4: [ ] 5: [ ] 6: [ ]
-    - Encoder: NVIDIA NVENC H.264
+    - Encoder: NVIDIA NVENC AV1
 - Encoder Settings
-    - Rate Control: CBR
-    - Bitrate: 10000 Kbps
+    - Rate Control: CQ P
+    - CQ Level: 50
     - Keyframe Interval: 0s
-    - Preset: P7: Slowest (Best Quality
+    - Preset: P7: Slowest (Best Quality)
     - Tuning: High Quality
-    - Multipass Mode: Two Passes (Full Resolution)
-    - Profile: high
-    - Look-ahead: []
-    - Psycho Visual Tuning: [x]
+    - Multipass Mode: Single Pass
+    - Profile: main
+    - Look-ahead: [ ]
+    - Psycho Visual Tuning: [ x ]
     - GPU: 0
     - Max B-frames: 2
 ### ./Audio
