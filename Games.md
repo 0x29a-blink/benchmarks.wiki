@@ -1,8 +1,8 @@
 # Garry's Mod (x64)
 ## Settings
-Resolution: 3840x2160
-Display Mode: Borderless Window
-Aspect Ration: Any/All
+- Resolution: 3840x2160
+- Display Mode: Borderless Window
+- Aspect Ration: Any/All
 
 Advanced
 - Model Detail: High
