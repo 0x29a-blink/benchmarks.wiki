@@ -1,4 +1,7 @@
 # Garry's Mod (x64)
+- Get the CSV data [here](https://github.com/0x29a-blink/benchmarks/tree/main/main/games/Garry's%20Mod%20(x64)).
+- View the benchmark video(s) [here](https://www.youtube.com/playlist?list=PLNOaFQZ3eyDL0AkpS0yqSZiWzEmki2rNI).
+- [Dark RP](https://youtu.be/PkcwejDKrzk) / [Surf](https://youtu.be/7p39YG5OO5U)
 ## Settings
 - Resolution: 3840x2160
 - Display Mode: Borderless Window
@@ -21,6 +24,9 @@ Advanced
 - Use 'Bloom' Effect when Avaliable: [ ]
 
 # BeamNG.drive - 0.26.2.0.14381 - Release - x64
+- Get the CSV data [here](https://github.com/0x29a-blink/benchmarks/tree/main/main/games/BeamNG.drive%20-%200.26.2.0.14381%20-%20Release%20-%20x64).
+- View the benchmark video(s) [here](https://www.youtube.com/playlist?list=PLNOaFQZ3eyDL0AkpS0yqSZiWzEmki2rNI).
+- [Direct Video Link](https://youtu.be/Svxv9ME_Umk)
 ## Settings
 ### Display
 - Display Mode: Fullscreen
@@ -50,6 +56,9 @@ Advanced
 - Grass Density: 1.0
 
 # Forza Horizon 5
+- Get the CSV data [here](https://github.com/0x29a-blink/benchmarks/tree/main/main/games/Forza%20Horizon%205).
+- View the benchmark video(s) [here](https://www.youtube.com/playlist?list=PLNOaFQZ3eyDL0AkpS0yqSZiWzEmki2rNI).
+- [Direct Video Link](https://youtu.be/IzCB1j4uXhA)
 ## Settings
 ### Video
 - Resolution: 3840x2160
@@ -77,6 +86,9 @@ Advanced
 - Ray Tracing Quality: Extreme
 
 # Mordhau
+- Get the CSV data [here](https://github.com/0x29a-blink/benchmarks/tree/main/main/games/Mordhau).
+- View the benchmark video(s) [here](https://www.youtube.com/playlist?list=PLNOaFQZ3eyDL0AkpS0yqSZiWzEmki2rNI).
+- [Direct Video Link](https://youtu.be/yqWniH8PZKM)
 ## Settings
 ### Display
 - Resolution: 3840x2160 16:9
@@ -108,6 +120,9 @@ Advanced
 - Lens Flares: [ x ]
 
 # Ready or Not (DirectX 12)
+- Get the CSV data [here](https://github.com/0x29a-blink/benchmarks/tree/main/main/games/Ready%20or%20Not%20(DirectX%2012)).
+- View the benchmark video(s) [here](https://www.youtube.com/playlist?list=PLNOaFQZ3eyDL0AkpS0yqSZiWzEmki2rNI).
+- [Direct Video Link](https://youtu.be/FgFf6BtRpkQ)
 ## Settings
 ### Simple Graphics Settings
 - Screen Mode: Windowed Fullscreen
