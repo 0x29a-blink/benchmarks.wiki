@@ -1,3 +1,18 @@
+## **I DO CHANGE SETTINGS IN BENCHMARKS SO IT'S PROBABLY EASIER TO VIEW THE VIDEO(S)**
+# Table of Contents
+- [Garry's Mod](https://github.com/0x29a-blink/benchmarks/wiki/Games/_edit#garrys-mod-x64) 
+    - [Garry's Mod Video (DarkRP)](https://youtu.be/PkcwejDKrzk) / [Garry's Mod Video (Surf)](https://youtu.be/7p39YG5OO5U)
+- [BeamNG](https://github.com/0x29a-blink/benchmarks/wiki/Games#beamngdrive---0262014381---release---x64)
+    - [BeamNG Video](https://youtu.be/Svxv9ME_Umk) [BeamNG Video (Second Test)](https://youtu.be/c2acPggxC1U)
+- [Forza Horizon 5](https://github.com/0x29a-blink/benchmarks/wiki/Games#forza-horizon-5)
+    - [Forza Horizon 5 Video](https://youtu.be/IzCB1j4uXhA)
+- [Mordhau](https://github.com/0x29a-blink/benchmarks/wiki/Games#mordhau)
+    - [Mordhau Video](https://youtu.be/yqWniH8PZKM)
+- [Ready or Not](https://github.com/0x29a-blink/benchmarks/wiki/Games#ready-or-not-directx-12)
+    - [Ready or Not Video](https://youtu.be/FgFf6BtRpkQ)
+- [Fortnite](https://github.com/0x29a-blink/benchmarks/wiki/Games/_edit#fortnite-directx-12)
+    - [Fortnite Video](https://youtu.be/OuNwNsfMR_U)
+
 # Garry's Mod (x64)
 - Get the CSV data [here](https://github.com/0x29a-blink/benchmarks/tree/main/main/games/Garry's%20Mod%20(x64)).
 - View the benchmark video(s) [here](https://www.youtube.com/playlist?list=PLNOaFQZ3eyDL0AkpS0yqSZiWzEmki2rNI).
@@ -148,3 +163,31 @@ Advanced
 - Mirror Dynamic Shadows: [ x ]
 - DLSS Quality: Quality
 - NVIDIA Reflex Low Latency: Enabled + Boost
+
+# Fortnite (DirectX 12)
+- Get the benchmark results [here](https://github.com/0x29a-blink/benchmarks/tree/main/main/games/Fortnite).
+- View the benchmark video(s) [here](https://www.youtube.com/playlist?list=PLNOaFQZ3eyDL0AkpS0yqSZiWzEmki2rNI).
+- [Direct Video Link](https://youtu.be/OuNwNsfMR_U)
+## Settings
+### Display
+- Window Mode: Windowed Fullscreen
+- Resolution: 3840x2160 16:9
+- vSync: Off
+- Frame Rate Limit: Unlimited
+- Rendering Mode: DirectX 12
+### Grahpics
+- Anti-Aliasing & Super Resolution: TSR Epic
+- Temporal Super Resolution: Native
+  - 100%
+- Nanite Virtualized Gemoetry: On
+- Virtual Shadows: Epic
+- Global Illumination: Lumen Epic
+- Reflections: Lumen Epic
+- View Distance: Epic
+- Textures: Epic
+- Auto Download High Resolution Textures: On
+- High Resolution Texture Reminders: On
+- Effects: Epic
+- Post Processing: Epic
+- Hardware Ray Tracing: On
+- NVIDIA Reflex Low Latency: On + Boost
