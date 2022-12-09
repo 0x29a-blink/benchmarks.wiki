@@ -27,6 +27,7 @@ Advanced
 - Get the CSV data [here](https://github.com/0x29a-blink/benchmarks/tree/main/main/games/BeamNG.drive%20-%200.26.2.0.14381%20-%20Release%20-%20x64).
 - View the benchmark video(s) [here](https://www.youtube.com/playlist?list=PLNOaFQZ3eyDL0AkpS0yqSZiWzEmki2rNI).
 - [Direct Video Link](https://youtu.be/Svxv9ME_Umk)
+- [Direct Video Link (Second Test)](https://youtu.be/c2acPggxC1U)
 ## Settings
 ### Display
 - Display Mode: Fullscreen
