@@ -1,5 +1,6 @@
 ## **I DO CHANGE SETTINGS IN BENCHMARKS SO IT'S PROBABLY EASIER TO VIEW THE VIDEO(S)**
 # Table of Contents
+You can find a playlist of all of the videos [here](https://www.youtube.com/playlist?list=PLNOaFQZ3eyDL0AkpS0yqSZiWzEmki2rNI)
 - [Garry's Mod](https://github.com/0x29a-blink/benchmarks/wiki/Games#garrys-mod-x64) 
     - [Garry's Mod Video (DarkRP)](https://youtu.be/PkcwejDKrzk) / [Garry's Mod Video (Surf)](https://youtu.be/7p39YG5OO5U)
 - [BeamNG](https://github.com/0x29a-blink/benchmarks/wiki/Games#beamngdrive---0262014381---release---x64)
