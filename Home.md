@@ -15,7 +15,7 @@ Corsair 4TB MP600 PRO XT GEN 4
 Elgato Game Capture 4K60 Pro MK.2
 Valve Index
 ```
-## Perhiperals
+## Peripherals
 ### Monitors
 ```
 2x 32" BenQ EW3270U (3840x2160 60hz VA)
