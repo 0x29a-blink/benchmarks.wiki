@@ -51,7 +51,7 @@ Logitech Z407 Speakers
     - Encoder: NVIDIA NVENC AV1
 - Encoder Settings
     - Rate Control: CQ P
-    - CQ Level: 50
+    - CQ Level: 15
     - Keyframe Interval: 0s
     - Preset: P7: Slowest (Best Quality)
     - Tuning: High Quality
