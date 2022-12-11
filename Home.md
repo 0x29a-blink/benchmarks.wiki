@@ -84,4 +84,4 @@ Logitech Z407 Speakers
 - Integer FPS Value: 120
 
 # Benchmark Tools
-NVIDIA Performance Overlay (Alt + R) w/ Logs
+MSI Afterburner w/ RivaTuner Statistics Server
