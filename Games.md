@@ -1,4 +1,4 @@
-## **I DO CHANGE SETTINGS IN BENCHMARKS SO IT'S PROBABLY EASIER TO VIEW THE VIDEO(S)**
+## **I DO CHANGE SETTINGS IN BENCHMARKS SO IT'S 100% EASIER TO VIEW THE VIDEO(S)**
 # Table of Contents
 You can find a playlist of all of the videos [here](https://www.youtube.com/playlist?list=PLNOaFQZ3eyDL0AkpS0yqSZiWzEmki2rNI).
 - [Garry's Mod](https://github.com/0x29a-blink/benchmarks/wiki/Games#garrys-mod-x64) 
@@ -18,8 +18,9 @@ You can find a playlist of all of the videos [here](https://www.youtube.com/play
 
 # Garry's Mod (x64)
 - View the benchmarks playlist [here](https://www.youtube.com/playlist?list=PLNOaFQZ3eyDL0AkpS0yqSZiWzEmki2rNI).
-- Get the CSV data [here](https://github.com/0x29a-blink/benchmarks/tree/main/main/games/Garry's%20Mod%20(x64)).
-- [DarkRP Benchmark Video](https://youtu.be/PkcwejDKrzk) / [Surf Benchmark Video](https://youtu.be/7p39YG5OO5U).
+- Get the CSV data [here](https://github.com/0x29a-blink/benchmarks/tree/main/main/games/Garry's%20Mod%20(x64)). The `new` folder contains all the new information regarding benchmarks.
+- **[UPDATED VIDEO](https://youtu.be/eMJGXSnUEww).**
+- *[DarkRP Old](https://youtu.be/PkcwejDKrzk) / [Surf Old](https://youtu.be/7p39YG5OO5U).*
 
 # BeamNG.drive - 0.26.2.0.14381 - Release - x64
 - View the benchmarks playlist [here](https://www.youtube.com/playlist?list=PLNOaFQZ3eyDL0AkpS0yqSZiWzEmki2rNI).
