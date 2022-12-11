@@ -4,7 +4,7 @@ You can find a playlist of all of the videos [here](https://www.youtube.com/play
 - [Garry's Mod](https://github.com/0x29a-blink/benchmarks/wiki/Games#garrys-mod-x64) 
     - [Garry's Mod Video](https://youtu.be/eMJGXSnUEww)
 - [BeamNG](https://github.com/0x29a-blink/benchmarks/wiki/Games#beamngdrive---0262014381---release---x64)
-    - [BeamNG Video](https://youtu.be/Svxv9ME_Umk) [BeamNG Video (Second Test)](https://youtu.be/c2acPggxC1U)
+    - [BeamNG Video](https://youtu.be/Svxv9ME_Umk) / [BeamNG Video (Second Test)](https://youtu.be/c2acPggxC1U)
 - [Forza Horizon 5](https://github.com/0x29a-blink/benchmarks/wiki/Games#forza-horizon-5)
     - [Forza Horizon 5 Video](https://youtu.be/IzCB1j4uXhA)
 - [Mordhau](https://github.com/0x29a-blink/benchmarks/wiki/Games#mordhau)
